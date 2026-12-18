@@ -11,5 +11,4 @@
    :entry "main.janet"
    :languages ["json"]
    :extensions {"json" ["json"]}
-   :lsp {"json" {:single-file true}}
    :capabilities [:process-execution :editor-access]})
